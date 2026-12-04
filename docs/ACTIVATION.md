@@ -7,4 +7,4 @@
 
 O cliente 1.2.5 usa uma chave pública para verificar assinatura e validade na entrada do código. A emissão é administrada no portal, com assinatura separada do launcher. O controle é do launcher Belcost. Trate o código como credencial pessoal.
 
-A primeira release no GitHub só deve incluir o executável após a revisão do pacote e do fluxo de ativação. A auditoria local da 1.2.5 registra como pendentes a revogação de códigos já aceitos pelo cliente offline e a limitação de tentativas no campo de ativação.
+O instalador separado na [release 1.2.5](../../../releases/tag/v1.2.5) mantém o fluxo de ativação original. A auditoria local registra como pendentes a revogação de códigos já aceitos pelo cliente offline e a limitação de tentativas no campo de ativação.

@@ -8,7 +8,7 @@
 
 The **Project Belcost GTA6 Compatibility** is an experimental Windows PC compatibility and performance project developed in Brazil by **Serginho Belcost**, founder of the **Menor Ódio** community. It incorporates work from Victory, credited under the applicable licenses.
 
-**1.2.5 status** — Documentation and the performance report template are available here. The GitHub installer is pending review of component licenses and the activation flow. Once approved, the package and its SHA-256 checksum will appear in [Releases](../../releases).
+**Download the 1.2.5 installer** — The Belcost Hub executable and its SHA-256 checksum are on the [release page](../../releases/tag/v1.2.5). Installation requires an authorized `BELCOST` component folder compatible with version 1.2.5.
 
 ## Developer-reported benchmark
 
