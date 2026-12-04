@@ -4,9 +4,9 @@
 
 # Belcost Port
 
-**Project Belcost GTA6 Compatibility** · PC Compatibility & Performance · **Experimental Build**
+**Projeto brasileiro 🇧🇷** · PC Compatibility & Performance · **Experimental Build**
 
-O Belcost Port é um projeto experimental de compatibilidade e otimização para PC, desenvolvido por **Serginho Belcost**, fundador da comunidade **Menor Ódio**. O projeto integra contribuições do Victory com os respectivos créditos e licenças. O foco é estabilidade, gerenciamento de memória e desempenho gráfico no Windows.
+O **Project Belcost GTA6 Compatibility** é uma iniciativa experimental de compatibilidade e otimização para PC, desenvolvida no Brasil por **Serginho Belcost**, fundador da comunidade **Menor Ódio**. O projeto integra contribuições do Victory com os respectivos créditos e licenças. O foco é estabilidade, gerenciamento de memória e desempenho gráfico no Windows.
 
 [English](README.en.md) · [Releases](../../releases) · [Discord Menor Ódio](https://discord.gg/DW9B2ezs28) · [Portal da comunidade](https://menor-odio-belcost.alexcollther-321.chatgpt.site/)
 

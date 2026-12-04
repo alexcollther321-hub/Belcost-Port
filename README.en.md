@@ -4,9 +4,9 @@
 
 [Português](README.md) · [Releases](../../releases) · [Discord](https://discord.gg/DW9B2ezs28)
 
-**Project Belcost GTA6 Compatibility** · **Experimental Build**
+**Brazilian project 🇧🇷** · PC Compatibility & Performance · **Experimental Build**
 
-Belcost Port is a Windows PC compatibility and performance project developed by **Serginho Belcost**, founder of the **Menor Ódio** community. It incorporates work from Victory, credited under the applicable licenses.
+The **Project Belcost GTA6 Compatibility** is an experimental Windows PC compatibility and performance project developed in Brazil by **Serginho Belcost**, founder of the **Menor Ódio** community. It incorporates work from Victory, credited under the applicable licenses.
 
 **1.2.5 status** — Documentation and the performance report template are available here. The GitHub installer is pending review of component licenses and the activation flow. Once approved, the package and its SHA-256 checksum will appear in [Releases](../../releases).
 
