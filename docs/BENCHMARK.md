@@ -14,7 +14,7 @@ Resultados experimentais informados pelo desenvolvedor para Belcost + Victory.
 
 ## Proveniência
 
-O número de gameplay estável descreve um trecho observado da sessão. Resolução interna e de saída, upscaling, preset, driver, duração, rota, definição de janela da média e versão exata do executável dessa medição permanecem sem registro correspondente identificado. O ZIP 1.2.5 é a referência de distribuição e tem verificações de build registradas separadamente.
+O número de gameplay estável descreve um trecho observado da sessão. Resolução interna e de saída, upscaling, preset, driver, duração, rota, definição de janela da média e versão exata do executável dessa medição permanecem sem registro correspondente identificado. As verificações de instalação do Hub 1.2.5 estão registradas separadamente.
 
 A pasta de relatórios disponível contém sessões antigas com i7-14700KF e RTX 4070 SUPER e sessões locais com Ryzen 5 5500 e RTX 3060. A auditoria não vinculou esses registros à medição declarada acima. O benchmark permanece identificado como informado pelo desenvolvedor.
 

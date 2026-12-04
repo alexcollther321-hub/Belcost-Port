@@ -14,6 +14,8 @@ The **Project Belcost GTA6 Compatibility** is an experimental Windows PC compati
 
 **26 FPS during stable gameplay**, **38 FPS on average**, and **54 FPS peak** on an Intel Core i7-14700 and an NVIDIA GeForce RTX 4070 SUPER with 12 GB of GDDR6X. Frame Generation was disabled. Exact capture settings and session duration are unconfirmed. See the [benchmark details](docs/BENCHMARK.md).
 
+[Technical project status](docs/PROJECT-STATUS.en.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
 ## Installation and access
 
 1. Join [Menor Ódio](https://discord.gg/DW9B2ezs28), register and submit your hardware configuration.

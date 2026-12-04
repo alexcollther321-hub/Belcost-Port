@@ -35,4 +35,5 @@ Resultados experimentais informados pelo desenvolvedor com **Intel Core i7-14700
 - [Benchmark e metodologia](docs/BENCHMARK.md)
 - [Diagnóstico de problemas](docs/TROUBLESHOOTING.md)
 - [Modelo de relatório](docs/PERFORMANCE-REPORT.md)
+- [Roteiro](ROADMAP.md) · [Compatibilidade](docs/COMPATIBILITY.md) · [Problemas conhecidos](docs/KNOWN-ISSUES.md) · [Contribuições](CONTRIBUTING.md)
 - [Histórico](CHANGELOG.md) · [Segurança](SECURITY.md) · [Créditos](THIRD-PARTY-NOTICES.md) · [Avisos do projeto](DISCLAIMER.md)
