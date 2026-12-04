@@ -1,6 +1,8 @@
 # Instalação no Windows
 
-1. Abra a [página de Releases](../../../releases) e baixe o pacote autorizado e o arquivo `.sha256` da mesma versão. Até a primeira publicação, acompanhe a disponibilidade no [Portal Menor Ódio](https://menor-odio-belcost.alexcollther-321.chatgpt.site/#biblioteca).
+O primeiro instalador para o GitHub está em revisão. Use este guia quando houver um pacote autorizado para você.
+
+1. Quando a build for publicada na [página de Releases](../../../releases), baixe o pacote e o arquivo `.sha256` da mesma versão.
 2. No PowerShell, compare o resultado de `Get-FileHash -Algorithm SHA256 -LiteralPath '.\BELCOST-PORT-1.2.5.zip'` com a soma publicada.
 3. Extraia o **ZIP inteiro** em uma pasta. Mantenha `BELCOST` ao lado de **Belcost Hub.exe**.
 4. Feche o jogo e o launcher em uso. Abra o instalador, conclua a instalação e inicie pelo Belcost Hub.

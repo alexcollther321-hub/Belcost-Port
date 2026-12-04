@@ -10,6 +10,8 @@ O Belcost Port é um projeto experimental de compatibilidade e otimização para
 
 [English](README.en.md) · [Releases](../../releases) · [Discord Menor Ódio](https://discord.gg/DW9B2ezs28) · [Portal da comunidade](https://menor-odio-belcost.alexcollther-321.chatgpt.site/)
 
+**Status da 1.2.5** — A documentação e o modelo de relatório já estão disponíveis neste repositório. O instalador para o GitHub aguarda a revisão das licenças dos componentes e do fluxo de ativação. Quando aprovado, o pacote será publicado em [Releases](../../releases) com a soma SHA-256.
+
 ## Desempenho nativo
 
 ![Gameplay estável a 26 FPS, média de 38 FPS e pico de 54 FPS](assets/benchmark.png)
@@ -20,13 +22,11 @@ O Belcost Port é um projeto experimental de compatibilidade e otimização para
 
 Resultados experimentais informados pelo desenvolvedor com **Intel Core i7-14700** e **GeForce RTX 4070 SUPER, 12 GB GDDR6X**, com **Frame Generation desativado**. A medição citada acompanha o projeto como referência. Consulte a [ficha do benchmark](docs/BENCHMARK.md) para o que foi possível confirmar.
 
-## Como testar
+## Como participar dos testes
 
-1. Abra [Releases](../../releases) para consultar a versão autorizada aprovada.
-2. Extraia o pacote inteiro e execute **Belcost Hub.exe**. Veja a [instalação](docs/INSTALLATION.md).
-3. Entre no [Discord Menor Ódio](https://discord.gg/DW9B2ezs28), faça seu registro, informe o hardware e solicite o código.
-4. Insira o código no launcher e inicie a sessão. Veja a [ativação](docs/ACTIVATION.md).
-5. Compartilhe um [relatório de desempenho](docs/PERFORMANCE-REPORT.md) no Discord ou em [Issues](../../issues). Os relatórios ajudam a escolher e avaliar as próximas correções.
+1. Entre no [Discord Menor Ódio](https://discord.gg/DW9B2ezs28), faça seu registro e informe seu hardware.
+2. Quando houver uma build autorizada disponível para você, siga o guia de [instalação](docs/INSTALLATION.md) e solicite um código de [ativação](docs/ACTIVATION.md) para o launcher.
+3. Compartilhe um [relatório de desempenho](docs/PERFORMANCE-REPORT.md) no Discord ou em [Issues](../../issues).
 
 ## Documentação
 
