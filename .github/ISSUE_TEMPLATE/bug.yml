@@ -1,0 +1,23 @@
+name: Erro ou travamento
+description: Descreva um problema reproduzível no launcher ou no motor.
+title: "[Erro] "
+body:
+  - type: markdown
+    attributes:
+      value: "Registre apenas dados que possam ficar públicos. Use o canal privado da moderação para arquivos sensíveis."
+  - type: input
+    id: version
+    attributes:
+      label: Versão e motor
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Resultado obtido, resultado esperado e configuração do PC

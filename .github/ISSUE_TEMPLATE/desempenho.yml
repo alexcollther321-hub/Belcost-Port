@@ -1,0 +1,40 @@
+name: Relatório de desempenho
+description: Envie métricas de uma sessão do Belcost Port.
+title: "[Desempenho] "
+body:
+  - type: markdown
+    attributes:
+      value: "Revise anexos e remova dados pessoais, caminhos, tokens e códigos de ativação."
+  - type: input
+    id: discord
+    attributes:
+      label: Usuário no Discord (opcional)
+  - type: input
+    id: build
+    attributes:
+      label: Versão do Belcost e motor
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware e software
+      placeholder: "CPU, GPU, RAM, VRAM, Windows e driver"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Cenário, configuração e duração
+      placeholder: "Rota, duração, resoluções, preset, cache, upscaling e Frame Generation"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: FPS e recursos
+      placeholder: "FPS mínimo, médio, máximo, 1% low se medido, RAM e VRAM médias/máximas e temperaturas"
+  - type: textarea
+    id: issues
+    attributes:
+      label: Travamentos, problemas gráficos, observações e log revisado
