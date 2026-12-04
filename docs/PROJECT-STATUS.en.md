@@ -13,4 +13,6 @@
 
 The exact runtime revision, scene, duration, resolution and upscaling settings for the reported benchmark are unconfirmed. The Hub's installation checks cover the launcher and its package. Independent gameplay validation is pending.
 
+The team requested a PortWatch VI Watchlist review on 4 December 2026. Follow the [public submission](https://github.com/4lwayz/portwatch-vi/issues/444) for the review status.
+
 [English README](../README.en.md) · [Benchmark methodology](BENCHMARK.md) · [Changelog](../CHANGELOG.md) · [Compatibility](COMPATIBILITY.md) · [Known issues](KNOWN-ISSUES.md) · [Upstream credits](../THIRD-PARTY-NOTICES.md)

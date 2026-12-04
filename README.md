@@ -37,3 +37,4 @@ Resultados experimentais informados pelo desenvolvedor com **Intel Core i7-14700
 - [Modelo de relatório](docs/PERFORMANCE-REPORT.md)
 - [Roteiro](ROADMAP.md) · [Compatibilidade](docs/COMPATIBILITY.md) · [Problemas conhecidos](docs/KNOWN-ISSUES.md) · [Contribuições](CONTRIBUTING.md)
 - [Histórico](CHANGELOG.md) · [Segurança](SECURITY.md) · [Créditos](THIRD-PARTY-NOTICES.md) · [Avisos do projeto](DISCLAIMER.md)
+- [Pedido de avaliação no PortWatch VI](https://github.com/4lwayz/portwatch-vi/issues/444)
