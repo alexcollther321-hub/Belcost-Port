@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 2.0.2 — Belcost Hub
+
+- Nova biblioteca com Dock lateral, seleção de motor e acesso ao ranking.
+- Presença opcional para instalações vinculadas a um código, com desligamento pelo launcher.
+- Verificação automatizada de instalação, atualização, saves, perfis F1, cache, integridade e exportação de desempenho.
+
 ## 1.2.5 — candidata à primeira release no GitHub
 
 - Ajustes de seleção e ativação de Frame Generation nos perfis do launcher.

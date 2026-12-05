@@ -10,7 +10,7 @@ O **Project Belcost GTA6 Compatibility** é uma iniciativa experimental de compa
 
 [English](README.en.md) · [Releases](../../releases) · [Discord Menor Ódio](https://discord.gg/DW9B2ezs28) · [Portal da comunidade](https://menor-odio-belcost.alexcollther-321.chatgpt.site/)
 
-**Baixar o instalador 1.2.5** — O executável do Belcost Hub e sua soma SHA-256 estão na [página da release](../../releases/tag/v1.2.5). Para instalar, você precisa da pasta `BELCOST` autorizada e compatível com a versão 1.2.5.
+**Baixar o instalador 2.0.2** — O executável do Belcost Hub e sua soma SHA-256 estão na [página da release](../../releases/tag/v2.0.2). Para instalar, você precisa da pasta `BELCOST` autorizada e compatível com a versão 2.0.2.
 
 ## Desempenho nativo
 

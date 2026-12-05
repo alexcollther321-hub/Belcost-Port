@@ -2,8 +2,8 @@
 
 O executável do Belcost Hub é distribuído separadamente no GitHub. Para concluir a instalação, é necessário ter uma pasta `BELCOST` de origem autorizada e compatível com a versão exata do instalador.
 
-1. Na [release 1.2.5](../../../releases/tag/v1.2.5), baixe **Belcost-Hub-Setup-1.2.5.exe** e **Belcost-Hub-Setup-1.2.5.exe.sha256**.
-2. No PowerShell, compare o resultado de `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Belcost-Hub-Setup-1.2.5.exe'` com a soma publicada.
+1. Na [release 2.0.2](../../../releases/tag/v2.0.2), baixe **Belcost-Hub-Setup-2.0.2.exe** e **Belcost-Hub-Setup-2.0.2.exe.sha256**.
+2. No PowerShell, compare o resultado de `Get-FileHash -Algorithm SHA256 -LiteralPath '.\Belcost-Hub-Setup-2.0.2.exe'` com a soma publicada.
 3. Coloque sua pasta `BELCOST` autorizada ao lado do instalador.
 4. Feche o jogo e o launcher em uso. Abra o instalador, conclua a instalação e inicie pelo Belcost Hub.
 5. Na Biblioteca do launcher, selecione a pasta da sua cópia compatível e o motor. Use a [ativação](ACTIVATION.md) quando solicitado.
